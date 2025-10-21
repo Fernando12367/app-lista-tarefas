@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Tarefa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <div class="mobile-frame">
+        <div class="mobile-screen">
+            <div class="mobile-notch"></div>
+            
+            <div class="app-bg h-full flex flex-col">
+                <header class="flex justify-between items-center p-4 pt-10">
+                    <a href="lista-tarefas.html" class="p-2 rounded-full hover:bg-gray-200"><i data-lucide="arrow-left" class="w-6 h-6 text-primary-purple"></i></a>
+                    <h1 class="text-2xl font-bold text-primary-purple">Nova Tarefa</h1>
+                    <a href="perfil.html" class="w-10 h-10 rounded-full bg-purple-200 border border-purple-400 flex items-center justify-center cursor-pointer">
+                        <i data-lucide="user" class="w-6 h-6 text-primary-purple"></i>
+                    </a>
+                </header>
+                
+                <main class="flex-grow p-6 space-y-4">
+                    <div><label class="text-sm">Nome da tarefa</label><input type="text" placeholder="nome" class="w-full p-2 mt-1 rounded-md border"></div>
+                    <div><label class="text-sm">Descrição</label><textarea placeholder="descrição" rows="4" class="w-full p-2 mt-1 rounded-md border"></textarea></div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div><label class="text-sm">Data</label><input type="date" value="2025-10-03" class="w-full p-2 mt-1 rounded-md border"></div>
+                        <div><label class="text-sm">Hora</label><input type="time" value="15:44" class="w-full p-2 mt-1 rounded-md border"></div>
+                    </div>
+                    <div>
+                        <label class="text-sm">Prioridade</label>
+                        <div class="flex justify-around mt-2">
+                            <label class="flex items-center gap-2"><input type="radio" name="priority_new"> baixa</label>
+                            <label class="flex items-center gap-2"><input type="radio" name="priority_new" checked> média</label>
+                            <label class="flex items-center gap-2"><input type="radio" name="priority_new"> alta</label>
+                        </div>
+                    </div>
+                </main>
+                
+                <footer class="p-6 flex gap-4">
+                    <a href="lista-tarefas.html" class="w-full text-center primary-purple text-white py-3 rounded-lg font-bold hover:bg-purple-700">Salvar</a>
+                    <a href="lista-tarefas.html" class="w-full text-center bg-white text-gray-700 border border-gray-300 py-3 rounded-lg font-bold hover:bg-gray-100">Cancelar</a>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

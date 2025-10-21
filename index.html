@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - App de Tarefas</title>
+    <!-- Tailwind CSS para estilização rápida -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link para o seu arquivo de estilos compartilhados -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Biblioteca de ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- A estrutura do celular que vem do style.css -->
+    <div class="mobile-frame">
+        <div class="mobile-screen">
+            <div class="mobile-notch"></div>
+
+            <!-- Conteúdo específico da Tela de Login -->
+            <main class="app-bg h-full flex flex-col justify-center items-center p-8 space-y-6">
+                <!-- Ícone de usuário -->
+                <div class="w-32 h-32 rounded-full bg-purple-200 border-2 border-purple-400 flex items-center justify-center mb-6">
+                    <i data-lucide="user" class="w-16 h-16 text-primary-purple"></i>
+                </div>
+                
+                <!-- Campo de E-mail -->
+                <div class="w-full">
+                    <label class="text-sm text-gray-600">usuário</label>
+                    <div class="relative mt-1">
+                        <i data-lucide="mail" class="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400"></i>
+                        <input type="email" placeholder="e-mail" class="w-full pl-10 pr-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    </div>
+                </div>
+
+                <!-- Campo de Senha -->
+                <div class="w-full">
+                    <label class="text-sm text-gray-600">senha</label>
+                     <div class="relative mt-1">
+                        <i data-lucide="lock" class="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400"></i>
+                        <input type="password" placeholder="senha" class="w-full pl-10 pr-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    </div>
+                </div>
+                
+                <!-- Opções 'salvar login' e 'esqueceu a senha' -->
+                <div class="w-full flex justify-between items-center text-sm">
+                    <div class="flex items-center space-x-2">
+                        <input type="checkbox" id="save-login" class="rounded">
+                        <label for="save-login">salvar login</label>
+                    </div>
+                    <a href="#" class="text-blue-600 hover:underline">esqueceu a senha?</a>
+                </div>
+                
+                <!-- Botão de Login (leva para a lista de tarefas) -->
+                <a href="lista-tarefas.html" class="w-full primary-purple text-white text-center py-3 rounded-lg font-bold hover:bg-purple-700 transition-colors">
+                    Login
+                </a>
+                
+                <!-- Link para cadastro -->
+                <p class="text-sm text-center pt-4">
+                    Ainda não tem conta? <a href="#" class="text-blue-600 font-semibold hover:underline">cadastre-se</a>
+                </p>
+            </main>
+
+        </div>
+    </div>
+    
+    <script>
+        // Inicializa os ícones do Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>
+

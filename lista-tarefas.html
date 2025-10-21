@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <div class="mobile-frame">
+        <div class="mobile-screen">
+            <div class="mobile-notch"></div>
+            
+            <div class="app-bg h-full flex flex-col">
+                <header class="flex justify-between items-center p-4 pt-10">
+                    <h1 class="text-2xl font-bold text-primary-purple flex items-center gap-2"><i data-lucide="list-checks"></i>Lista de Tarefas</h1>
+                    <a href="perfil.html" class="w-10 h-10 rounded-full bg-purple-200 border border-purple-400 flex items-center justify-center cursor-pointer">
+                        <i data-lucide="user" class="w-6 h-6 text-primary-purple"></i>
+                    </a>
+                </header>
+                
+                <div class="flex justify-around p-4 text-sm">
+                    <div class="flex items-center gap-1"><input type="radio" name="filter" checked class="form-radio text-purple-600"> Todas</div>
+                    <div class="flex items-center gap-1"><input type="radio" name="filter" class="form-radio text-purple-600"> Concluídas</div>
+                    <div class="flex items-center gap-1"><input type="radio" name="filter" class="form-radio text-purple-600"> Pendentes</div>
+                </div>
+
+                <main class="flex-grow p-4 space-y-3 overflow-y-auto">
+                    <a href="detalhe-tarefa.html" class="flex items-center justify-between p-3 bg-purple-500 text-white rounded-lg cursor-pointer hover:bg-purple-600">
+                        <span>Tarefa 1</span>
+                        <div class="flex items-center gap-2 text-xs"><span>Concluída?</span><input type="checkbox" checked class="form-checkbox rounded text-purple-600 bg-gray-300"></div>
+                    </a>
+                    <a href="detalhe-tarefa.html" class="flex items-center justify-between p-3 bg-purple-500 text-white rounded-lg cursor-pointer hover:bg-purple-600">
+                        <span>Tarefa 2</span>
+                        <div class="flex items-center gap-2 text-xs"><span>Concluída?</span><input type="checkbox" class="form-checkbox rounded text-purple-600 bg-gray-300"></div>
+                    </a>
+                    <a href="detalhe-tarefa.html" class="flex items-center justify-between p-3 bg-purple-500 text-white rounded-lg cursor-pointer hover:bg-purple-600">
+                        <span>Tarefa 3</span>
+                        <div class="flex items-center gap-2 text-xs"><span>Concluída?</span><input type="checkbox" class="form-checkbox rounded text-purple-600 bg-gray-300"></div>
+                    </a>
+                    <a href="detalhe-tarefa.html" class="flex items-center justify-between p-3 bg-purple-500 text-white rounded-lg cursor-pointer hover:bg-purple-600">
+                        <span>Tarefa 4</span>
+                        <div class="flex items-center gap-2 text-xs"><span>Concluída?</span><input type="checkbox" checked class="form-checkbox rounded text-purple-600 bg-gray-300"></div>
+                    </a>
+                </main>
+                
+                <footer class="p-4">
+                    <a href="nova-tarefa.html" class="w-full primary-purple text-white py-3 rounded-lg font-bold hover:bg-purple-700 transition-colors flex items-center justify-center gap-2">
+                       <i data-lucide="plus-circle"></i> Nova tarefa
+                    </a>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

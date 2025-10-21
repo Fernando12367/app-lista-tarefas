@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Desempenho</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <div class="mobile-frame">
+        <div class="mobile-screen">
+            <div class="mobile-notch"></div>
+            
+            <div class="app-bg h-full flex flex-col">
+                <header class="flex justify-between items-center p-4 pt-10">
+                    <a href="perfil.html" class="p-2 rounded-full hover:bg-gray-200"><i data-lucide="arrow-left" class="w-6 h-6 text-primary-purple"></i></a>
+                    <h1 class="text-xl font-bold text-primary-purple">Meu Desempenho</h1>
+                    <a href="perfil.html" class="w-10 h-10 rounded-full bg-purple-200 border border-purple-400 flex items-center justify-center">
+                        <i data-lucide="user" class="w-6 h-6 text-primary-purple"></i>
+                    </a>
+                </header>
+
+                <main class="flex-grow p-6 space-y-8">
+                    <div>
+                        <h3 class="font-bold border-l-4 border-purple-600 pl-2 mb-4">Desempenho</h3>
+                        <div class="flex items-center justify-around space-x-4"><div class="relative w-24 h-24"><svg class="w-full h-full" viewBox="0 0 36 36"><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#d1c4e9" stroke-width="3"/><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#6D28D9" stroke-width="3" stroke-dasharray="75, 100" stroke-linecap="round"/></svg><div class="absolute inset-0 flex items-center justify-center text-primary-purple text-2xl font-bold"><i data-lucide="pie-chart"></i></div></div><div class="flex items-center gap-2"><input type="checkbox" checked class="form-checkbox text-purple-600"><span>Concluídas</span></div></div>
+                        <div class="flex items-center justify-around space-x-4 mt-6"><div class="relative w-24 h-24"><svg class="w-full h-full" viewBox="0 0 36 36"><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#d1c4e9" stroke-width="3"/><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#6D28D9" stroke-width="3" stroke-dasharray="25, 100" stroke-linecap="round"/></svg><div class="absolute inset-0 flex items-center justify-center text-primary-purple text-2xl font-bold"><i data-lucide="pie-chart"></i></div></div><div class="flex items-center gap-2"><input type="checkbox" checked class="form-checkbox text-purple-600"><span>Pendentes</span></div></div>
+                    </div>
+                    <div>
+                        <h3 class="font-bold border-l-4 border-purple-600 pl-2 mb-4">Produtividade Semanal</h3>
+                        <div class="flex justify-around items-end h-32 p-2 bg-gray-200 rounded-lg"><div class="w-6 bg-blue-500" style="height: 80%;"></div><div class="w-6 bg-blue-500" style="height: 60%;"></div><div class="w-6 bg-blue-500" style="height: 90%;"></div><div class="w-6 bg-blue-500" style="height: 50%;"></div><div class="w-6 bg-blue-500" style="height: 30%;"></div></div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
